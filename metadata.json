@@ -1,0 +1,6 @@
+{
+  "name": "SIAKAD Absensi 3 Kelas",
+  "description": "Sistem informasi absensi siswa untuk 3 kelas dengan peran Admin dan Guru serta fitur cetak laporan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
